@@ -28,6 +28,31 @@
           <a href="https://substack.com/@taisch" target="_blank" rel="noopener">Substack</a>.
         </p>
         <iframe class="luma-embed" src="https://luma.com/embed/calendar/cal-svlAAm6274ws9ZK/events" title="TAISCH events calendar" allowfullscreen loading="lazy"></iframe>
+
+        <section class="past-events">
+          <h2>Past events</h2>
+          {% if site.data.events.past_events and site.data.events.past_events.size > 0 %}
+          <ul class="past-events-list">
+            {% for event in site.data.events.past_events %}
+            <li class="past-event">
+              <div class="past-event-info">
+                <p class="past-event-date">{{ event.date }}</p>
+                <h3>{{ event.title }}</h3>
+                {% if event.description %}<p class="past-event-desc">{{ event.description }}</p>{% endif %}
+              </div>
+              {% if event.writeup %}
+              <a class="past-event-link" href="{{ event.writeup }}" target="_blank" rel="noopener">Read the write-up <span>→</span></a>
+              {% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <p class="past-events-empty">
+            Write-ups of past events will appear here. In the meantime, catch up on our
+            <a href="https://substack.com/@taisch" target="_blank" rel="noopener">Substack</a>.
+          </p>
+          {% endif %}
+        </section>
       </div>
     </main>
   </body>
