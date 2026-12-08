@@ -4,18 +4,14 @@
 #   - title: Name of the event
 #     date: March 14, 2026          # shown as written
 #     description: One-line summary  # optional
-#     writeup: https://taisch.substack.com/p/your-post-slug   # optional link to the Substack write-up
 #
 # Example (remove the leading "#" on each line to use it):
 #
 # - title: Coffeehouse Vol. 1
 #   date: March 14, 2026
 #   description: An evening of poetry, music and conversation on AI and the future.
-#   writeup: https://taisch.substack.com/p/coffeehouse-vol-1
 
-past_events: []
-  title: Hello, World \#1\: 'Initializing'
-  date: December 3rd, 2026
-  description: An evening of poetry, music and conversation on AI and the future.
-  writeup: https://taisch.substack.com/p/coffeehouse-vol-1
-
+past_events:
+  - title: "Hello, World #1: ‘Initializing’"
+    date: December 3rd, 2026
+    description: An evening of poetry, music and conversation on AI and the future.

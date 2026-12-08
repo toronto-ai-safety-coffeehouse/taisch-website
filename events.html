@@ -40,15 +40,12 @@
                 <h3>{{ event.title }}</h3>
                 {% if event.description %}<p class="past-event-desc">{{ event.description }}</p>{% endif %}
               </div>
-              {% if event.writeup %}
-              <a class="past-event-link" href="{{ event.writeup }}" target="_blank" rel="noopener">Read the write-up <span>→</span></a>
-              {% endif %}
             </li>
             {% endfor %}
           </ul>
           {% else %}
           <p class="past-events-empty">
-            Write-ups of past events will appear here. In the meantime, catch up on our
+            Past events will appear here. In the meantime, catch up on our
             <a href="https://substack.com/@taisch" target="_blank" rel="noopener">Substack</a>.
           </p>
           {% endif %}
